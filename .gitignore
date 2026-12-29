@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+cypress/screenshots/
+cypress/videos/
+coverage/
